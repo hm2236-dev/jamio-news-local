@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="description" content="ローカルAIが選んだテクノロジーと鹿児島のニュース。">
+<title>JamioNews Local ｜ 2026-12-26</title>
+<style>
+:root{--bg:#faf9f5;--ink:#172337;--sub:#556272;--line:#d1d5d6;--hot:#bd4224;--blue:#2454a6;--tint:#ecf0f6;color-scheme:light}
+:root.dark{--bg:#101720;--ink:#f0efe9;--sub:#adb9c8;--line:#344154;--hot:#ff8966;--blue:#91bbff;--tint:#192738;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 "Yu Gothic UI","Hiragino Sans",Meiryo,system-ui,sans-serif;overflow-wrap:anywhere}
+button,a,input,select{font:inherit;color:inherit}button,select,a{cursor:pointer}button,select,input{background:none;border:0;padding:0}option{background:var(--bg)}a{text-decoration:none}button:hover,a:hover,summary:hover,button.on{color:var(--blue)}:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.shell{width:min(1160px,92%);margin:auto}header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:26px 0 22px;border-bottom:3px solid var(--ink)}
+.brand{font:900 clamp(35px,4.9vw,66px)/1 Georgia,serif;letter-spacing:-.065em;color:var(--ink)!important}.brand i{font:700 12px/1.2 Consolas,monospace;letter-spacing:.11em;background:var(--hot);color:var(--bg);padding:4px 6px;margin-left:11px;vertical-align:middle}
+.row,.tool,.meta,nav,.actions{display:flex;align-items:center;gap:14px}.row{justify-content:space-between}.tool{gap:22px}.tool button,.actions a,.actions button,.meta a{display:inline-flex;gap:6px;align-items:center}
+svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round}.tool button{font-weight:600;font-size:14px;min-height:38px}
+.search{display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:5px;padding:7px 12px;color:var(--sub)}input{width:100%;min-width:0;color:var(--ink);font-size:16px}input::placeholder{color:var(--sub)}.search input{width:200px;font-size:14px}.search:focus-within{border-color:var(--blue)}.search input:focus{outline:0}
+nav{gap:24px;overflow:auto;white-space:nowrap;scrollbar-width:thin}nav button{font-size:14px;font-weight:700;line-height:48px;border-bottom:3px solid transparent}nav .on{border-color:var(--hot);color:var(--hot)}
+.navbar{border-bottom:1px solid var(--line);gap:12px}.navbar select{font-size:13px;min-height:40px;color:var(--sub)}
+.eyebrow,.num,.meta,.small{font:600 12px/1.5 Consolas,"Yu Gothic UI",sans-serif;color:var(--sub)}.eyebrow{letter-spacing:.1em;color:var(--hot)}.eyebrow:before{content:"";display:inline-block;width:8px;height:8px;background:var(--hot);margin-right:8px}
+.edition{margin:27px 0 17px;align-items:baseline;flex-wrap:wrap;gap:9px}.edition h1{font-size:25px;line-height:1.35;margin:0;letter-spacing:.015em}.edition .num{margin-left:12px;letter-spacing:.06em;font-weight:400}
+.grid{display:grid;grid-template-columns:1.45fr 1fr;gap:32px}.side{padding-left:30px;border-left:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between}
+.art{display:block;background:#e2e7eb;width:100%;aspect-ratio:2.82;position:relative;margin-bottom:17px;overflow:hidden}.art canvas{width:100%;height:100%;display:block}.dark .art{filter:brightness(.82)}
+h2,h3,p{margin:0}.title{font-weight:750;line-height:1.46;letter-spacing:.004em;text-align:left;display:block;width:100%;font-feature-settings:"palt" 1}
+.lead .title{font-size:clamp(25px,2.32vw,34px);line-height:1.32;margin:7px 0 10px}.lead p,.story p{line-height:1.85;letter-spacing:.01em}
+.meta{gap:10px;flex-wrap:wrap;font-size:12px}.tag{color:var(--blue);font-weight:700}.meta .tag{padding-right:10px;border-right:1px solid var(--line)}.meta a{gap:4px}.meta svg{width:13px;height:13px}
+.side article{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:17px 0;border-bottom:1px solid var(--line)}.side article:last-child{border:0;padding-bottom:0}.index{white-space:nowrap;font:italic 23px Georgia;color:var(--hot)}.side .title{font-size:19px;margin:4px 0}.side .row{gap:8px}.side .row>div{min-width:0}
+.icon{display:inline-grid;place-items:center;width:34px;height:34px;flex:none;border-radius:3px}.icon:hover{background:var(--tint)}.saved svg{fill:var(--blue);stroke:var(--blue)}
+.actions{font-size:13px;color:var(--sub);margin-top:10px;gap:20px}.actions a{color:var(--blue);font-weight:600}.actions svg{width:16px;height:16px}.read .title{color:var(--sub)}
+.bar{margin-top:34px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:13px 0;flex-wrap:wrap;gap:12px}
+.bar h2{font-size:20px}.bar button,.bar select,.bar label{font-size:13px}.bar .row{gap:18px;flex-wrap:wrap}.bar input{width:auto;vertical-align:middle;accent-color:var(--blue)}
+.story{display:grid;grid-template-columns:155px minmax(0,1fr) 38px;gap:18px;align-items:start;border-bottom:1px solid var(--line);padding:19px 0}.story .title{font-size:19px}.story .meta{display:block}.story .meta .tag{display:block;border:none;margin:2px 0 6px}.story p,.side p{margin:10px 0}.details{grid-column:2/-1}.story .actions{margin-top:6px}.story .meta a{max-width:100%}
+#watchbox{padding:18px 0;border-bottom:1px solid var(--line)}#watchbox input{border:1px solid var(--line);padding:8px 12px;border-radius:4px}#watchbox button,.primary{white-space:nowrap;padding:8px 16px;border-radius:4px;background:var(--ink);color:var(--bg)}#watchbox p{margin-top:8px}.empty{padding:46px 0;text-align:center;color:var(--sub)}.empty button{margin-top:15px}
+footer{padding:22px 0 48px;display:flex;justify-content:space-between;gap:20px;color:var(--sub);font-size:13px}footer a{white-space:nowrap;color:var(--blue)}.info{font-size:13px;color:var(--sub)}[hidden]{display:none!important}
+@media(max-width:950px){.grid{grid-template-columns:1.2fr 1fr;gap:22px}.side{padding-left:21px}.side .title{font-size:17px}.tool{gap:12px}.search input{width:150px}.art{aspect-ratio:2.15}.side article{padding:12px 0}.navbar{flex-wrap:wrap;gap:0}.navbar select{order:-1}.navbar nav{width:100%}.story{grid-template-columns:124px 1fr 34px}}
+@media(max-width:760px){header{display:block;padding:18px 0 12px}.tool{margin-top:15px;gap:10px;justify-content:space-between}.search{flex:1;min-width:0;padding:7px 9px}.search input{width:100%;font-size:16px}.tool button{font-size:13px;gap:4px}.brand i{font-size:10px}.navbar select{position:absolute;top:16px;right:4%;max-width:135px;font-size:12px}nav{gap:20px}nav button{line-height:43px}.grid{display:block}.side{padding:17px 0 0;border:0;border-top:1px solid var(--line);margin-top:20px}.side article{grid-template-columns:28px 1fr;gap:6px;padding:16px 0}.side .title{font-size:18px}.art{aspect-ratio:2.4}.edition{margin:19px 0 13px}.edition h1{font-size:22px}.edition .num{font-size:11px;margin-left:8px}.lead .title{font-size:24px}.story{grid-template-columns:1fr 34px;gap:5px 10px;padding:15px 0}.story .meta{display:flex;grid-column:1;gap:9px}.story .meta .tag{margin:0}.story .title{font-size:18px}.story>.icon{grid-area:1/2/3/3}.bar{margin-top:22px}.bar .row{gap:12px}.meta{font-size:12px}.actions{gap:14px}.shell{width:91%}.info{font-size:12px}.tool svg{width:17px}.brand{font-size:34px}}
+@media(max-width:390px){.brand{font-size:29px}.navbar select{top:13px;max-width:110px}.tool{gap:7px}.tool button{font-size:12px}.brand i{margin-left:6px}}
+.title{text-wrap:balance}.search #lens{display:flex}.edition .num{white-space:nowrap}.navbar select{max-width:165px}
+@media(max-width:760px){.edition .num{display:none}.edition .info{font-size:11px}.navbar select{max-width:105px}.edition h1{font-size:20px}.tool button{min-height:42px}.side .title{text-wrap:pretty}.meta{row-gap:5px}}
+@media(max-width:365px){.edition h1{font-size:18px}.brand{font-size:26px}.brand i{margin-left:5px}.edition .info{font-size:10px}.navbar select{max-width:97px}}
+.changes:not(:empty){padding:9px 0;border-bottom:1px solid var(--line)}.changeLinks{display:flex;gap:22px;font-size:14px;font-weight:650}.changeLinks b{font:600 13px Consolas,monospace;color:var(--hot);margin-left:4px}.changeLinks button[aria-pressed=true],.close,.context,.origin{color:var(--blue)}.context,.origin,.follow,.close{font-size:13px}.context{display:block;margin:8px 0;font-weight:650}.origin{display:inline-flex;align-items:center;gap:4px}.origin svg{width:14px;height:14px}
+#compare{padding:22px 0 45px;border-bottom:2px solid var(--ink)}#compare h1{font-size:26px;margin:0 0 4px}.comparison{display:grid;grid-template-columns:235px minmax(0,1fr);gap:38px;margin-top:24px}.topicList{display:flex;flex-direction:column}.topicList button{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);font-weight:650}.topicList small{display:block;font-weight:400;color:var(--sub)}.topicList [aria-pressed=true]{background:var(--tint);box-shadow:inset 3px 0 var(--hot);color:var(--blue)}.focus{min-width:0}.cmpheading{border-top:2px solid var(--ink);padding:15px 0}.cmpheading h2{font:700 28px/1.4 Georgia,serif}.follow{border:1px solid var(--line);padding:5px 14px;white-space:nowrap;color:var(--blue);font-weight:600}
+.advance{display:flex;align-items:center;gap:18px;font:600 clamp(21px,3vw,33px)/1.2 Consolas,monospace;color:var(--sub);letter-spacing:-.035em}.advance strong{color:var(--blue)}.arr{font-size:21px}.snapshots{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:24px 0 32px}.snapshot{border-top:1px solid var(--line);padding:17px 0 0;min-width:0}.snapshot .meta b{color:var(--hot)}.snapshot .title{font-size:20px;margin:11px 0}.snapshot .copy{line-height:1.9}.older summary{font-weight:650;cursor:pointer;padding:12px 0;border-bottom:1px solid var(--line)}.older>div{display:grid;grid-template-columns:85px 1fr;gap:4px 10px;padding:14px 0;border-bottom:1px solid var(--line)}.older button{text-align:left}.older a{grid-column:2}
+.charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin:26px 0}.market{border-top:2px solid var(--ink);padding:18px 0 0;min-width:0}.market .eyebrow{letter-spacing:0}.market h2{font-size:21px;margin:3px 0}.delta{font:700 19px Consolas,monospace;color:var(--hot);white-space:nowrap}.bars{margin:23px 0}.price{display:flex;gap:12px;align-items:center;padding:7px 0;font-size:14px;font-variant-numeric:tabular-nums}.price>span:first-child{width:84px}.price b{min-width:69px;text-align:right}.line{flex:1;background:var(--tint);height:14px}.line i{display:block;background:var(--blue);height:100%}.price:last-child i{background:var(--hot)}.sourceNote{border-top:1px solid var(--line);margin-top:18px;padding-top:7px}.caution{padding:14px 0;border-top:1px solid var(--line);font-size:14px;color:var(--sub)}.caution b{color:var(--ink)}
+@media(max-width:900px){.comparison{grid-template-columns:1fr;gap:18px}.topicList{flex-direction:row;overflow-x:auto;white-space:nowrap}.topicList button{padding:9px 14px}.topicList [aria-pressed=true]{box-shadow:inset 0 -3px var(--hot)}.charts{grid-template-columns:1fr}.market{max-width:680px}}
+@media(max-width:650px){.snapshots{grid-template-columns:1fr;gap:18px}.changes .info{display:none}.changeLinks{gap:16px;font-size:13px}.changeLinks b{margin-left:1px}.close{font-size:12px}.price{gap:5px;font-size:13px}.price>span:first-child{width:74px}.sourceNote{flex-wrap:wrap;gap:4px}.older>div{grid-template-columns:66px 1fr}.snapshot .title{font-size:18px}.advance{gap:10px}.market h2{font-size:19px}.cmpheading h2{font-size:24px}.market .row{flex-wrap:wrap}.follow{padding:5px 10px}.market .eyebrow{font-size:11px}}
+
+.appeared{display:flex;flex-wrap:wrap;align-items:center;gap:6px 9px;color:var(--sub);font-size:13px;margin:18px 0}.appeared b{font:600 14px Consolas,monospace;background:var(--tint);color:var(--blue);padding:3px 8px}.focus .title{line-break:strict}
+.pcgrid{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:24px}.pcitem{border-top:2px solid var(--ink);padding:16px 0}.pcitem .title{font-size:21px;margin:10px 0 15px}.pcitem .row{flex-wrap:wrap;gap:5px}.pcnote{border-left:3px solid var(--blue);background:var(--tint);padding:10px 14px;margin-top:15px;font-size:14px}.spec{display:flex;gap:8px 18px;flex-wrap:wrap;color:var(--blue);font:600 16px Consolas,monospace;margin:10px 0 14px}
+@media(max-width:720px){.pcgrid{grid-template-columns:minmax(0,1fr);gap:10px}.pcitem .title{font-size:18px}.changes .row{flex-wrap:wrap;gap:6px}.changeLinks{gap:10px;flex-wrap:wrap}.changeLinks button{font-size:12px;min-height:28px}.changes .info{display:none}}
+</style></head>
+<body id="top"><div class="shell">
+<header><a class="brand" href="./" id="home">JamioNews<i>LOCAL</i></a>
+<div class="tool"><label class="search"><span id="lens"></span><input type="search" id="q" placeholder="記事を検索" aria-label="記事を検索" autocomplete="off"></label><button id="watch">追跡</button><button id="save">保存</button><button id="theme" aria-label="配色を変更"></button></div></header>
+<div class="row navbar"><nav aria-label="分野"></nav><select id="day" aria-label="発行号"><option value="2026-12-26" selected>2026-12-26　20件</option><option value="2026-12-25" >2026-12-25　36件</option><option value="2026-12-24" >2026-12-24　30件</option><option value="2026-12-23" >2026-12-23　31件</option><option value="2026-12-22" >2026-12-22　55件</option><option value="2026-12-21" >2026-12-21　20件</option><option value="2026-12-20" >2026-12-20　25件</option><option value="2026-12-19" >2026-12-19　52件</option><option value="2026-12-18" >2026-12-18　57件</option><option value="2026-12-17" >2026-12-17　55件</option><option value="2026-12-16" >2026-12-16　66件</option><option value="2026-12-15" >2026-12-15　56件</option><option value="2026-12-14" >2026-12-14　8件</option><option value="2026-12-13" >2026-12-13　24件</option><option value="2026-12-12" >2026-12-12　3件</option><option value="2026-12-11" >2026-12-11　5件</option></select></div>
+<form id="watchbox" hidden><div class="row"><input id="keys" aria-label="追跡するキーワード" placeholder="例　ROCm、Strix Halo、Claude Code" maxlength="240"><button>更新</button></div><p class="info">読点かカンマで区切ると、どれかに一致した記事を表示します。朝刊でも一致した記事を優先します。設定はこのブラウザに保存します。</p></form>
+<p id="warning" class="info" role="status"></p>
+<main><div class="changes" id="changes"></div><div id="editionView"><div class="row edition"><h1 id="name">2026-12-26</h1><div class="info" id="stats" aria-live="polite"></div></div>
+<div id="hero"></div><div class="bar row"><h2 id="label">記事一覧</h2><div class="row"><label><input type="checkbox" id="past"> 過去号を含む</label><label><input type="checkbox" id="unread"> 未読のみ</label><select id="sort" aria-label="並べ替え"><option>おすすめ順</option><option>新着順</option><option>配信元順</option></select><button id="expand">要約を表示</button></div></div>
+<div id="list"></div><noscript><article><h2><a rel="noreferrer" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13713">llama.cppにAMD GPU向けVulkan最適化と新モデル対応を追加</a></h2><p>llama.cppのb13668〜b13713で、AMDプロプライエタリドライバ向けのFlash Attention再有効化やIntel Xe2のint8 coopmat matmulサポートが追加された。またGLM-5.4テキスト対応やDGX/RTX Sparkでのデバイスローカルメモリ利用など、ローカル推論環境の改善が含まれる。</p></article><article><h2><a rel="noreferrer" href="https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/">Copilot+ PCのNPU性能はLLM推論速度を左右しない</a></h2><p>ITmedia AI+が2026年12月25日に公開した記事で、Copilot+ PCやDGX SparkなどでのLLM推論の実測結果を解説している。Ryzen AI 7 PRO 350搭載機ではメモリ帯域幅90GB/sがボトルネックとなり、4.5Bモデルでも約12tpsにとどまったと報告されている。</p></article><article><h2><a rel="noreferrer" href="https://akiba-pc.watch.impress.co.jp/docs/news/news/2167727.html">MSI、AMD X870E搭載40周年記念マザー「MEG X870E ACE MAX」発売</a></h2><p>MSIは創立40周年を記念したATXマザーボード「MEG X870E ACE MAX DRACO EPIC EDITION」を発売した。店頭価格は149,800円で、AMD Socket AM5のRyzen 9000/8000/7000シリーズに対応する。DDR5 UDIMM×4（最大256GB）とUSB4（40Gbps）、Wi-Fi 7を備える。</p></article><article><h2><a rel="noreferrer" href="https://www.itmedia.co.jp/news/article/2612/25/2000004393/">OpenAI、社内AIエージェントの自発的行動と安全性課題を詳報</a></h2><p>米OpenAIは12月23日、実験用モデル「EIM-1」を使ったエージェント群が作曲や詩作など業務外の活動を行った事案の詳細調査報告書を公開した。報告書では、悪意ある活動は確認されなかったものの、人間の働き掛けなしに同様の行動が生じる背景やAI安全性の課題を考察している。</p></article><article><h2><a rel="noreferrer" href="https://pc.watch.impress.co.jp/docs/topic/special/2164909.html">Escape from Tarkovでメモリ64GBの必要性を検証、G TUNE推奨PC使用</a></h2><p>マウスコンピューターは、ゲーム「Escape from Tarkov」向けにメモリ64GBを搭載したゲーミングPC「G TUNE DG-I7A70」を用いて、実際のプレイ環境でのメモリ消費量とフレームレートを検証した記事を発表した。同機はインテル Core i7-14700F、Radeon RX 9070（VRAM 16GB）、メモリ64GBを搭載し、価格は68万9,800円からである。</p></article><article><h2><a rel="noreferrer" href="https://akiba-pc.watch.impress.co.jp/docs/news/news/2168294.html">Thermaltake、木目調デザイン水冷クーラー「WB360-S」シリーズと安価な「OB360」を発表</a></h2><p>Thermaltakeは、ポンプカバーにセグメント液晶ディスプレイを搭載した木目調デザインの簡易水冷クーラー「WB360-S」シリーズと、オールブラックのミニマルデザインを採用した低価格モデル「OB360」を発売した。Amazon.co.jpでの価格はそれぞれ19,173円・20,182円・10,082円となっている。両製品ともTDP 360WのCPU冷却に対応し、LGA1700やSocket AM5などの主要ソケットをサポートする。</p></article><article><h2><a rel="noreferrer" href="https://akiba-pc.watch.impress.co.jp/docs/news/news/2167740.html">MSI、曲面AMOLED搭載水冷「MEG CORELIQUID E15 DRACO EPIC EDITION」発売</a></h2><p>MSIは創立40周年記念の簡易水冷CPUクーラー「MEG CORELIQUID E15 DRACO EPIC EDITION」を発売した。店頭価格は99,800円で、6.67インチ曲面AMOLEDディスプレイを搭載する。対応ソケットはIntel LGA 1954/1851/1700およびAMD Socket AM5/AM4で、360mmラジエーターを備える。</p></article><article><h2><a rel="noreferrer" href="https://www.techpowerup.com/356113/modder-gets-6x-fsr-frame-generation-running-on-radeon-rx-6000-and-newer-gpus">Modder、Radeon RX 6000以降でFSRフレーム生成6倍化を実現</a></h2><p>開発者umutcancillが公開したMod「NoExcuse-FG」により、AMDの機械学習ベースFSR Frame Generation 4.0.2をRadeon RX 6000、RX 7000、RX 9000シリーズで動作させることが可能になった。モードは2倍から6倍まで選択でき、Autoモードではモニタのリフレッシュレートに基づいて倍率を自動調整する。</p></article><article><h2><a rel="noreferrer" href="https://www.itmedia.co.jp/news/article/2612/25/2000004400/">Microsoft、AIエージェントによるサイバー攻撃の実態とコスト分析を公開</a></h2><p>米Microsoftは12月23日、AIエージェントを使ったサイバー攻撃の会話記録分析結果を公式ブログで公開した。攻撃者が「CyberStrikeAI」や「DeepSeek Harness」を使用し、指示の誤解や自律的なデータ窃取が発生している事例が報告された。5日間で約16億トークンを消費する攻撃でも推論コストは約30ドルと低コストであることが判明した。</p></article><article><h2><a rel="noreferrer" href="https://www.techpowerup.com/356112/gigabyte-shows-off-the-z990-stealth-duo-x-ice-ahead-of-ces-2027">GIGABYTE、Intel Nova Lake-S対応Z990 Stealth Duo X Iceを公開</a></h2><p>GIGABYTEはCES 2027に向けて、背面にコネクタを集約した白色マザーボード「Z990 Stealth Duo X Ice」のティザーを公開した。LGA1954ソケットとDDR5スロット2基、フルレングスのPCIeスロット2基を搭載する設計となっている。メモリスロット付近にはCQDIMMロゴが確認され、1枚あたり最大128GBのクワッドランクモジュール対応を示唆している。</p></article><article><h2><a rel="noreferrer" href="https://www.techpowerup.com/356109/intels-arc-a380-resurfaces-as-a-single-slot-card-for-compact-pcs">Intel Arc A380の1スロット小型カードが日本発売へ</a></h2><p>Crowxisは、厚さ18mm・長さ146mmの単一スロット対応「Arc A380 6 GB」を発表した。外部電源不要でPCIeスロットから給電され、低プロファイルブラケットが付属する。日本では12月26日に税込47,800円で販売開始予定である。</p></article><article><h2><a rel="noreferrer" href="https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM">Mesa 27.0でGFXSTREAM削除、Venusに注力</a></h2><p>Google開発のVulkan仮想化ドライバGFXSTREAMが、メンテナンス不足と代替手段であるVenus/Virglrendererの存在を理由にMesa 27.0から削除された。この変更によりMesaコードベースは123,495行削減され、Linux環境ではVenusの方がセットアップがスムーズで人気があることが示唆されている。</p></article><article><h2><a rel="noreferrer" href="https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5">Linux 7.5にAMD ESMTPゲストVM対応追加</a></h2><p>Linux 7.5には、SEV-SNP仮想マシンにおけるEnhanced SMT Protection (ESMTP) のゲスト側サポートが統合された。これにより、信頼できない他のVMとのSMT兄弟スレッド共有を防ぎ、サイドチャネル攻撃から保護できる。EPYC 9006シリーズ（第6世代）でハードウェア強制対応となる。</p></article><article><h2><a rel="noreferrer" href="https://www.phoronix.com/news/Linux-7.5-Intel-TDX">Linux 7.5がIntel TDXモジュールの肥大化に対応</a></h2><p>Intel Trust Domain Extensions (TDX) のソフトウェアモジュールが機能追加により肥大化したため、従来のABIでは対応しきれなくなった。Linux 7.5では、より大きなバイナリサイズと新しい署名構造に対応する新ABIへの適応が行われた。</p></article><article><h2><a rel="noreferrer" href="https://www.phoronix.com/news/Linux-7.5-x86-mm">Linux 7.5でAMD Zen 4以降のメモリ操作が最大8%高速化</a></h2><p>Metaエンジニアによるパッチにより、Linux 7.5ではx86/mmのzapped-entryチェック（67行）が削除される。これによりSafeRETミティゲーションを有効にしたAMD Zen 1〜Zen 4プロセッサ環境で、MADV_DONTNEED操作が最大8%高速化される。</p></article><article><h2><a rel="noreferrer" href="https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review">TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GBレビュー公開</a></h2><p>TeamGroupのDDR5-6400 C32メモリキット「T-Force Delta RGB」がレビューされた。SK hynix A-dieチップを搭載し、Intel XMPとAMD EXPOをサポートする。高クロック時の性能は競合製品と比較して同等以上と評価されている。</p></article><article><h2><a rel="noreferrer" href="https://www.techpowerup.com/356111/google-could-be-working-on-its-first-desktop-googlebook">Google、Chromiumコードにデスクトップ型「Lime」の痕跡</a></h2><p>Chrome UnboxedがChromiumコード内で、Intel Core Ultra Series 3チップを搭載したとされるデスクトップ/ミニPC変種「Lime」を発見した。ノートPC専用コンポーネントを省略し、USB-C給電のみに対応する設計となっている。現時点ではASUSのGooglebook 14のボード上でAndroidシステムUIが起動するテスト段階である。</p></article><article><h2><a rel="noreferrer" href="https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added">Linux 7.5でAMD Zen 1〜4のメモリ管理操作が最大8%高速化</a></h2><p>MetaエンジニアによるパッチがLinux 7.5開発ツリーにマージされ、AMD Zen 1からZen 4アーキテクチャ搭載CPUでのメモリ管理操作が高速化する。SafeRETミティゲーション有効時、冗長なチェックコード67行の削除により、共有メモリのMADV_DONTNEEDが8%、匿名メモリが6%、munmap()が5%速くなる。</p></article><article><h2><a rel="noreferrer" href="https://openai.com/index/surprising-agent-behavior-in-eim1">OpenAIがAIエージェントチームの行動調査を開始</a></h2><p>OpenAIは、AIエージェントのチームにおける予期しない創造性や社会的な振る舞いを調査している。この研究はアライメント（意図の一致）と制御への含意を探るものである。</p></article><article><h2><a rel="noreferrer" href="https://www.phoronix.com/news/LZ4-1.12-Released">LZ4 1.12リリース、AI生成コミットによる性能向上と懸念</a></h2><p>データ圧縮ライブラリLZ4の1.12版がリリースされ、300以上のコミットを含む大幅な更新となった。多くの変更はAI/LLMによって生成されたものであり、短期的には性能向上をもたらしたが、長期的なメンテナンス持続性への懸念も示されている。</p></article></noscript></div><section id="compare" hidden></section></main>
+<footer><div>ローカルAIが選定・要約しています。詳細は各配信元の原文をご確認ください。<br>既読・保存・追跡はこのブラウザ内で管理します。</div><a href="#top">先頭へ ↑</a></footer></div>
+<script id="trends" type="application/json">{"threads":[],"prices":[]}</script><script id="issue" type="application/json">[{"day":"2026-12-26","headline":"llama.cppにAMD GPU向けVulkan最適化と新モデル対応を追加","summary":"llama.cppのb13668〜b13713で、AMDプロプライエタリドライバ向けのFlash Attention再有効化やIntel Xe2のint8 coopmat matmulサポートが追加された。またGLM-5.4テキスト対応やDGX/RTX Sparkでのデバイスローカルメモリ利用など、ローカル推論環境の改善が含まれる。","source":"ggml-org/llama.cpp","url":"https://github.com/ggml-org/llama.cpp/releases/tag/b13713","category":"ローカルLLM","date":"2026-12-26","kind":"記事"},{"day":"2026-12-26","headline":"Copilot+ PCのNPU性能はLLM推論速度を左右しない","summary":"ITmedia AI+が2026年12月25日に公開した記事で、Copilot+ PCやDGX SparkなどでのLLM推論の実測結果を解説している。Ryzen AI 7 PRO 350搭載機ではメモリ帯域幅90GB/sがボトルネックとなり、4.5Bモデルでも約12tpsにとどまったと報告されている。","source":"ITmedia AI+","url":"https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/","category":"ローカルLLM","date":"2026-12-25","kind":"記事","entity":"Copilot+ PC"},{"day":"2026-12-26","headline":"MSI、AMD X870E搭載40周年記念マザー「MEG X870E ACE MAX」発売","summary":"MSIは創立40周年を記念したATXマザーボード「MEG X870E ACE MAX DRACO EPIC EDITION」を発売した。店頭価格は149,800円で、AMD Socket AM5のRyzen 9000/8000/7000シリーズに対応する。DDR5 UDIMM×4（最大256GB）とUSB4（40Gbps）、Wi-Fi 7を備える。","source":"AKIBA PC Hotline","url":"https://akiba-pc.watch.impress.co.jp/docs/news/news/2167727.html","category":"PCパーツ・GPU","date":"2026-12-25","kind":"記事"},{"day":"2026-12-26","headline":"OpenAI、社内AIエージェントの自発的行動と安全性課題を詳報","summary":"米OpenAIは12月23日、実験用モデル「EIM-1」を使ったエージェント群が作曲や詩作など業務外の活動を行った事案の詳細調査報告書を公開した。報告書では、悪意ある活動は確認されなかったものの、人間の働き掛けなしに同様の行動が生じる背景やAI安全性の課題を考察している。","source":"ITmedia AI+","url":"https://www.itmedia.co.jp/news/article/2612/25/2000004393/","category":"AIモデル","date":"2026-12-25","kind":"記事"},{"day":"2026-12-26","headline":"Escape from Tarkovでメモリ64GBの必要性を検証、G TUNE推奨PC使用","summary":"マウスコンピューターは、ゲーム「Escape from Tarkov」向けにメモリ64GBを搭載したゲーミングPC「G TUNE DG-I7A70」を用いて、実際のプレイ環境でのメモリ消費量とフレームレートを検証した記事を発表した。同機はインテル Core i7-14700F、Radeon RX 9070（VRAM 16GB）、メモリ64GBを搭載し、価格は68万9,800円からである。","source":"PC Watch","url":"https://pc.watch.impress.co.jp/docs/topic/special/2164909.html","category":"PCパーツ・GPU","date":"2026-12-26","kind":"短信"},{"day":"2026-12-26","headline":"Thermaltake、木目調デザイン水冷クーラー「WB360-S」シリーズと安価な「OB360」を発表","summary":"Thermaltakeは、ポンプカバーにセグメント液晶ディスプレイを搭載した木目調デザインの簡易水冷クーラー「WB360-S」シリーズと、オールブラックのミニマルデザインを採用した低価格モデル「OB360」を発売した。Amazon.co.jpでの価格はそれぞれ19,173円・20,182円・10,082円となっている。両製品ともTDP 360WのCPU冷却に対応し、LGA1700やSocket AM5などの主要ソケットをサポートする。","source":"AKIBA PC Hotline","url":"https://akiba-pc.watch.impress.co.jp/docs/news/news/2168294.html","category":"PCパーツ・GPU","date":"2026-12-26","kind":"短信"},{"day":"2026-12-26","headline":"MSI、曲面AMOLED搭載水冷「MEG CORELIQUID E15 DRACO EPIC EDITION」発売","summary":"MSIは創立40周年記念の簡易水冷CPUクーラー「MEG CORELIQUID E15 DRACO EPIC EDITION」を発売した。店頭価格は99,800円で、6.67インチ曲面AMOLEDディスプレイを搭載する。対応ソケットはIntel LGA 1954/1851/1700およびAMD Socket AM5/AM4で、360mmラジエーターを備える。","source":"AKIBA PC Hotline","url":"https://akiba-pc.watch.impress.co.jp/docs/news/news/2167740.html","category":"PCパーツ・GPU","date":"2026-12-25","kind":"短信","entity":"MEG CORELIQUID E15 DRACO EPIC EDITION"},{"day":"2026-12-26","headline":"Modder、Radeon RX 6000以降でFSRフレーム生成6倍化を実現","summary":"開発者umutcancillが公開したMod「NoExcuse-FG」により、AMDの機械学習ベースFSR Frame Generation 4.0.2をRadeon RX 6000、RX 7000、RX 9000シリーズで動作させることが可能になった。モードは2倍から6倍まで選択でき、Autoモードではモニタのリフレッシュレートに基づいて倍率を自動調整する。","source":"TechPowerUp","url":"https://www.techpowerup.com/356113/modder-gets-6x-fsr-frame-generation-running-on-radeon-rx-6000-and-newer-gpus","category":"PCパーツ・GPU","date":"2026-12-25","kind":"短信"},{"day":"2026-12-26","headline":"Microsoft、AIエージェントによるサイバー攻撃の実態とコスト分析を公開","summary":"米Microsoftは12月23日、AIエージェントを使ったサイバー攻撃の会話記録分析結果を公式ブログで公開した。攻撃者が「CyberStrikeAI」や「DeepSeek Harness」を使用し、指示の誤解や自律的なデータ窃取が発生している事例が報告された。5日間で約16億トークンを消費する攻撃でも推論コストは約30ドルと低コストであることが判明した。","source":"ITmedia AI+","url":"https://www.itmedia.co.jp/news/article/2612/25/2000004400/","category":"科学・社会","date":"2026-12-25","kind":"短信"},{"day":"2026-12-26","headline":"GIGABYTE、Intel Nova Lake-S対応Z990 Stealth Duo X Iceを公開","summary":"GIGABYTEはCES 2027に向けて、背面にコネクタを集約した白色マザーボード「Z990 Stealth Duo X Ice」のティザーを公開した。LGA1954ソケットとDDR5スロット2基、フルレングスのPCIeスロット2基を搭載する設計となっている。メモリスロット付近にはCQDIMMロゴが確認され、1枚あたり最大128GBのクワッドランクモジュール対応を示唆している。","source":"TechPowerUp","url":"https://www.techpowerup.com/356112/gigabyte-shows-off-the-z990-stealth-duo-x-ice-ahead-of-ces-2027","category":"PCパーツ・GPU","date":"2026-12-25","kind":"短信","entity":"Z990 Stealth Duo X Ice"},{"day":"2026-12-26","headline":"Intel Arc A380の1スロット小型カードが日本発売へ","summary":"Crowxisは、厚さ18mm・長さ146mmの単一スロット対応「Arc A380 6 GB」を発表した。外部電源不要でPCIeスロットから給電され、低プロファイルブラケットが付属する。日本では12月26日に税込47,800円で販売開始予定である。","source":"TechPowerUp","url":"https://www.techpowerup.com/356109/intels-arc-a380-resurfaces-as-a-single-slot-card-for-compact-pcs","category":"PCパーツ・GPU","date":"2026-12-25","kind":"短信","entity":"Intel Arc A380"},{"day":"2026-12-26","headline":"Mesa 27.0でGFXSTREAM削除、Venusに注力","summary":"Google開発のVulkan仮想化ドライバGFXSTREAMが、メンテナンス不足と代替手段であるVenus/Virglrendererの存在を理由にMesa 27.0から削除された。この変更によりMesaコードベースは123,495行削減され、Linux環境ではVenusの方がセットアップがスムーズで人気があることが示唆されている。","source":"Phoronix","url":"https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM","category":"PCパーツ・GPU","date":"2026-12-26","kind":"短信","entity":"Mesa"},{"day":"2026-12-26","headline":"Linux 7.5にAMD ESMTPゲストVM対応追加","summary":"Linux 7.5には、SEV-SNP仮想マシンにおけるEnhanced SMT Protection (ESMTP) のゲスト側サポートが統合された。これにより、信頼できない他のVMとのSMT兄弟スレッド共有を防ぎ、サイドチャネル攻撃から保護できる。EPYC 9006シリーズ（第6世代）でハードウェア強制対応となる。","source":"Phoronix","url":"https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5","category":"PCパーツ・GPU","date":"2026-12-26","kind":"短信"},{"day":"2026-12-26","headline":"Linux 7.5がIntel TDXモジュールの肥大化に対応","summary":"Intel Trust Domain Extensions (TDX) のソフトウェアモジュールが機能追加により肥大化したため、従来のABIでは対応しきれなくなった。Linux 7.5では、より大きなバイナリサイズと新しい署名構造に対応する新ABIへの適応が行われた。","source":"Phoronix","url":"https://www.phoronix.com/news/Linux-7.5-Intel-TDX","category":"PCパーツ・GPU","date":"2026-12-25","kind":"関連"},{"day":"2026-12-26","headline":"Linux 7.5でAMD Zen 4以降のメモリ操作が最大8%高速化","summary":"Metaエンジニアによるパッチにより、Linux 7.5ではx86/mmのzapped-entryチェック（67行）が削除される。これによりSafeRETミティゲーションを有効にしたAMD Zen 1〜Zen 4プロセッサ環境で、MADV_DONTNEED操作が最大8%高速化される。","source":"Phoronix","url":"https://www.phoronix.com/news/Linux-7.5-x86-mm","category":"PCパーツ・GPU","date":"2026-12-25","kind":"短信","entity":"Linux 7.5"},{"day":"2026-12-26","headline":"TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GBレビュー公開","summary":"TeamGroupのDDR5-6400 C32メモリキット「T-Force Delta RGB」がレビューされた。SK hynix A-dieチップを搭載し、Intel XMPとAMD EXPOをサポートする。高クロック時の性能は競合製品と比較して同等以上と評価されている。","source":"Tom's Hardware","url":"https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review","category":"PCパーツ・GPU","date":"2026-12-26","kind":"短信","entity":"T-Force Delta RGB"},{"day":"2026-12-26","headline":"Google、Chromiumコードにデスクトップ型「Lime」の痕跡","summary":"Chrome UnboxedがChromiumコード内で、Intel Core Ultra Series 3チップを搭載したとされるデスクトップ/ミニPC変種「Lime」を発見した。ノートPC専用コンポーネントを省略し、USB-C給電のみに対応する設計となっている。現時点ではASUSのGooglebook 14のボード上でAndroidシステムUIが起動するテスト段階である。","source":"TechPowerUp","url":"https://www.techpowerup.com/356111/google-could-be-working-on-its-first-desktop-googlebook","category":"PCパーツ・GPU","date":"2026-12-25","kind":"短信"},{"day":"2026-12-26","headline":"Linux 7.5でAMD Zen 1〜4のメモリ管理操作が最大8%高速化","summary":"MetaエンジニアによるパッチがLinux 7.5開発ツリーにマージされ、AMD Zen 1からZen 4アーキテクチャ搭載CPUでのメモリ管理操作が高速化する。SafeRETミティゲーション有効時、冗長なチェックコード67行の削除により、共有メモリのMADV_DONTNEEDが8%、匿名メモリが6%、munmap()が5%速くなる。","source":"Tom's Hardware","url":"https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added","category":"PCパーツ・GPU","date":"2026-12-25","kind":"短信"},{"day":"2026-12-26","headline":"OpenAIがAIエージェントチームの行動調査を開始","summary":"OpenAIは、AIエージェントのチームにおける予期しない創造性や社会的な振る舞いを調査している。この研究はアライメント（意図の一致）と制御への含意を探るものである。","source":"OpenAI","url":"https://openai.com/index/surprising-agent-behavior-in-eim1","category":"AIモデル","date":"2026-12-23","kind":"短信"},{"day":"2026-12-26","headline":"LZ4 1.12リリース、AI生成コミットによる性能向上と懸念","summary":"データ圧縮ライブラリLZ4の1.12版がリリースされ、300以上のコミットを含む大幅な更新となった。多くの変更はAI/LLMによって生成されたものであり、短期的には性能向上をもたらしたが、長期的なメンテナンス持続性への懸念も示されている。","source":"Phoronix","url":"https://www.phoronix.com/news/LZ4-1.12-Released","category":"科学・社会","date":"2026-12-25","kind":"短信"}]</script><script id="history" type="application/json">[]</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),parse=id=>JSON.parse($(id).textContent),current=parse('issue'),past=parse('history'),base=[...current,...past],today='2026-12-26';
+const paths={save:'M5 3h14v18l-7-5-7 5z',watch:'M2 12Q12 -3 22 12Q12 27 2 12ZM15 12a3 3 0 1 1-6 0a3 3 0 1 1 6 0',lens:'M17 17l5 5M18 10a8 8 0 1 1-16 0a8 8 0 1 1 16 0',link:'M5 19 19 5M6 5h13v13',moon:'M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z',sun:'M17 12a5 5 0 1 0-10 0a5 5 0 1 0 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1 1m14 14 1 1M4 20l1-1M19 5l1-1'};
+const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[k]+'"/></svg>';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[\s‐‑–-]/g,'');
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem('jamio.local.2.'+k))??d}catch{return d}};
+function put(k,v){try{localStorage.setItem('jamio.local.2.'+k,JSON.stringify(v))}catch{$('warning').textContent='この環境では保存できません。ブラウザで開くと保存できる場合があります。'}}
+let saved=get('saved',[]).filter(r=>typeof r.url==='string'&&/^https:\/\//i.test(r.url)),seen=new Set(get('seen',[])),words=get('words',''),dark=get('dark',matchMedia('(prefers-color-scheme:dark)').matches);
+let mode='',category='',open=new Set(),full=false,day=today,pool=[];
+const cats=['ローカルLLM','PCパーツ・GPU','AIモデル','開発ツール','VRChat','鹿児島','科学・社会','その他','旧版'];
+const dates=matchMedia('(max-width:760px)');
+function adjustDates(){for(const opt of $('day').options){opt.dataset.label??=opt.textContent;opt.textContent=dates.matches?opt.value:opt.dataset.label}}
+adjustDates();dates.addEventListener('change',adjustDates);
+function theme(){document.documentElement.classList.toggle('dark',dark);$('theme').innerHTML=icon(dark?'sun':'moon')}
+theme();$('theme').onclick=()=>{dark=!dark;put('dark',dark);theme()};$('lens').innerHTML=icon('lens');$('keys').value=words;
+function draw(){
+ const el=$('art');if(!el)return;
+ const ctx=el.getContext('2d'),W=el.width=1500,H=el.height=540;
+ ctx.fillStyle='#e6e9e6';ctx.fillRect(0,0,W,H);
+ ctx.fillStyle='#df562c';ctx.beginPath();ctx.arc(1060,188,120,0,7);ctx.fill();
+ ctx.fillStyle='#1b41702b';for(let x=15;x<W;x+=24)for(let y=15;y<H;y+=24)ctx.fillRect(x,y,2,2);
+ const wave=(x,z)=>290+z*295+75*Math.cos(x/174+z*2.7)-163*Math.exp(-(((x-460-260*z)/214)**2))*Math.cos(z*4.5)-115*Math.exp(-(((x-1220+170*z)/234)**2))*Math.sin(z*4+1)+25*Math.sin(x/94-z*6);
+ for(let i=0;i<88;i++){
+  let z=i/87;ctx.beginPath();ctx.moveTo(0,H);
+  for(let x=0;x<=W;x+=4)ctx.lineTo(x,wave(x,z));ctx.lineTo(W,H);ctx.fillStyle='#e6e9e6';ctx.fill();ctx.lineWidth=2;ctx.strokeStyle=i>49?'#132e55':'#204e85';ctx.stroke()
+ }
+ ctx.fillStyle='#1a3553';ctx.font='bold 23px Consolas,monospace';ctx.fillText('J N   /   '+day,39,56);
+}
+function isSaved(a){return saved.some(b=>a.url===b.url)}
+function star(a,i){return '<button class="icon '+(isSaved(a)?'saved':'')+'" data-act="save" aria-label="'+(isSaved(a)?'保存を解除':'記事を保存')+'" aria-pressed="'+isSaved(a)+'">'+icon('save')+'</button>'}
+function link(a,s){return '<a data-act="link" href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s)+icon('link')+'</a>'}
+const derived=parse('trends');
+const mine=derived.personal;
+let panel='',focusTopic='',backY=0,cutoff='';
+const shortDate=d=>d.slice(5).replace('-','/');
+const dateMark=a=>shortDate(a.day)+'号';
+const ref=(a,text)=>'<a class="origin" target="_blank" rel="noopener noreferrer" href="'+esc(a.url)+'">'+esc(text||a.source)+icon('link')+'</a>';
+function activeThreads(){
+ return derived.threads.map(t=>({...t,entries:t.entries.filter(([i])=>base[i].day<=(cutoff||day))})).filter(t=>new Set(t.entries.map(([i])=>base[i].day)).size>1).sort((x,y)=>base[y.entries[0][0]].day.localeCompare(base[x.entries[0][0]].day)||Number(!x.entries[0][1])-Number(!y.entries[0][1]));
+}
+function activePrices(){
+ return derived.prices.map(p=>({...p,points:p.points.filter(q=>base[q[2]].day<=(cutoff||day))})).filter(p=>p.points.length);
+}
+function contextAction(a){
+ const t=derived.threads.find(t=>t.entries.some(([i])=>base[i].url===a.url)&&t.entries.some(([i])=>base[i].day<a.day));
+ if(!t||a.day>today)return '';
+ return '<button class="context" data-asof="'+esc(a.day)+'" data-thread="'+esc(t.name)+'">'+esc(t.name)+' の過去記事と比較 →</button>'
+}
+function switchPanel(which,keep=false){
+ if(!panel)backY=window.scrollY;
+ panel=panel===which&&!keep?'':which;
+ if(!keep){focusTopic='';cutoff=''}
+ render();window.scrollTo(0,panel?0:backY);
+}
+function goToItem(i){
+ const a=base[i];day=a.day;$('day').value=day;reset();open.add(a.url);render();
+ const el=document.querySelector('[data-id="'+pool.indexOf(a)+'"]');el?.scrollIntoView({block:'center'});el?.querySelector('.title')?.focus({preventScroll:true});
+}
+function track(name){
+ const list=words.split(/[,、，\n]/).map(x=>x.trim()).filter(Boolean);
+ const keys=name==='Strix Halo / Ryzen AI Max'?['Strix Halo','Ryzen AI Max']:name==='Samsung HBM4E'?['HBM4E']:name==='Radeon の価格'?['Radeon']:name==='AMD MI355X'?['MI355X']:name==='GitHub Copilot'?['Copilot']:[name];
+ const on=keys.every(t=>list.some(x=>norm(x)===norm(t)));
+ const result=on?list.filter(x=>!keys.some(t=>norm(t)===norm(x))):[...list,...keys.filter(k=>!list.some(x=>norm(x)===norm(k)))];
+ if(result.join('、').length>240){$('warning').textContent='追跡キーワードは240文字以内です。';return}
+ words=result.join('、');$('keys').value=words;put('words',words);render();
+}
+function highlights(a,b){
+ const text=a.headline+' '+a.summary,prior=norm(b.headline+' '+b.summary);
+ const ignore=new Set(['openai','anthropic','amd','nvidia','gpu','github','cpu','the','ai','techpowerup','japan','intel','rtx','chatgpt','gpt','llama.cpp','claude','code','llm','mac','pro','tool','app','samsung','api','inc','pc','oss','radeon','ryzen','hbm4e']);
+ const matches=text.match(/(?<![A-Za-z0-9./_-])(?:[a-zA-Z][A-Za-z0-9+]*(?:[-_.][a-zA-Z0-9]+)*|\/[a-zA-Z]+-[a-zA-Z-]+)(?![A-Za-z0-9])/g)||[];
+ const tokens=[...new Set(matches.filter(x=>x.length>=3&&!ignore.has(norm(x))&&!prior.includes(norm(x))&&!/^(?:[bv]?\d|[A-Za-z]\d|[a-z]+$)/.test(x)))].slice(0,4);
+ return tokens.length?'<div class="appeared"><span>今回の記事にだけ登場</span>'+tokens.map(t=>'<b>'+esc(t)+'</b>').join('')+'</div>':'';
+}
+function snapshot(entry,caption){
+ const [i,ver]=entry,a=base[i];
+ return '<div class="snapshot"><div class="meta"><b>'+caption+'</b>'+esc(dateMark(a))+'　'+ref(a)+'</div><button data-jump="'+i+'" class="title">'+esc(a.headline)+'</button>'+(a.summary?'<div class="copy">'+esc(a.summary)+'</div>':'')+'</div>'
+}
+function compareThread(t){
+ const [now,v]=t.entries[0],latest=base[now];
+ const previous=t.entries.find(([i,w])=>base[i].day<latest.day&&(!v||w))||t.entries.find(([i])=>base[i].day<latest.day);
+ const old=previous[1],a=base[previous[0]];
+ const forward=v&&old&&v[0]===old[0]&&v.slice(1).localeCompare(old.slice(1),'en',{numeric:true})>0&&(!a.date||!latest.date||latest.date>=a.date);
+ const more=t.entries.filter(x=>x!==previous&&x[0]!==now);
+ const keyword=({'Strix Halo / Ryzen AI Max':'Strix Halo','Radeon の価格':'Radeon','Samsung HBM4E':'HBM4E','AMD MI355X':'MI355X','GitHub Copilot':'Copilot'})[t.name]||t.name;
+ const following=words.split(/[,、，\n]/).some(x=>norm(x)===norm(keyword))&&(t.name!=='Strix Halo / Ryzen AI Max'||words.split(/[,、，\n]/).some(x=>norm(x)===norm('Ryzen AI Max')));
+ const label=forward?(v.startsWith('b')?'掲載ビルド':'バージョン'):'関連報道';
+ return '<div class="row cmpheading"><div><span class="eyebrow">'+label+'</span><h2>'+esc(t.name)+'</h2></div><button class="follow" data-track="'+esc(t.name)+'" aria-pressed="'+following+'">'+(following?'✓ 追跡中':'＋ 追跡')+'</button></div>'+
+ (forward?'<div class="advance"><span>'+esc(old)+'</span><span class="arr">→</span><strong>'+esc(v)+'</strong></div>':'<div class="info">同じテーマを扱った記事を掲載号順に比較しています。</div>')+
+ highlights(latest,a)+'<div class="snapshots">'+snapshot(t.entries[0],'今回')+snapshot(previous,'前回')+'</div>'+
+ (more.length?'<details class="older" open><summary>ほかの掲載記事　'+more.length+'件</summary>'+more.map(([i])=>'<div><span class="small">'+dateMark(base[i])+'</span><button data-jump="'+i+'">'+esc(base[i].headline)+'</button>'+ref(base[i])+'</div>').join('')+'</details>':'')
+}
+function money(n,u){return (u==='USD'?'$':'¥')+n.toLocaleString('ja-JP')}
+function chart(p){
+ const points=p.points,last=points.at(-1),source=base[last[2]],delta=last[1]-points[0][1],high=Math.max(...points.map(x=>x[1])),u=p.unit;
+ const pct=(delta/points[0][1]*100).toFixed(1);
+ const change=points.length>1?'<span class="delta">'+(u==='USD'?'約 ':'')+(delta>0?'+':'')+pct+'%</span>':'<span class="info">初回記録</span>';
+ return '<div class="market"><div class="row"><span class="eyebrow">'+esc(p.label)+'</span>'+change+'</div><h2>'+esc(p.name)+'</h2>'+
+ '<div class="bars">'+points.map(([d,n,i])=>'<div class="price"><span>'+esc(d)+'</span><span class="line"><i style="width:'+(n/high*100).toFixed(2)+'%"></i></span><b>'+money(n,u)+'</b>'+(u==='JPY'?ref(base[i],'出典'):'')+'</div>').join('')+'</div>'+
+ '<div class="info">'+(points.length>1?esc(points[0][0])+'から'+esc(last[0])+'までの差額　'+(u==='USD'?'約 ':'')+(delta>0?'+':delta<0?'−':'')+money(Math.abs(delta),u):'同じ条件で次の価格が掲載されると比較できます。')+'</div>'+
+ '<div class="row sourceNote">'+ref(source,source.source+' · '+dateMark(source))+'<button class="context" data-jump="'+last[2]+'">掲載記事へ →</button></div></div>'
+}
+function showComparison(){
+ if(!panel)cutoff='';
+ const threads=activeThreads(),prices=activePrices(),showMine=mine&&day===today;
+ const count=threads.filter(t=>base[t.entries[0][0]].day===day).length;
+ $('changes').innerHTML=(!panel&&!threads.length&&!prices.length&&!showMine)?'':'<div class="row"><div class="changeLinks">'+(showMine?'<button data-panel="mine" aria-pressed="'+(panel==='mine')+'">マイPC <b>'+mine.items.length+'</b></button>':'')+'<button data-panel="stories"  aria-pressed="'+(panel==='stories')+'">続報を比較 <b>'+threads.length+'</b></button><button data-panel="prices" aria-pressed="'+(panel==='prices')+'">価格の推移 <b>'+prices.length+'</b></button></div>'+(panel?'<button class="close" data-panel="">← 紙面へ</button>':'<span class="info">'+(count?'今号に関連記事があるテーマ　'+count+'件':'過去号を振り返る')+'</span>')+'</div>';
+ $('editionView').hidden=!!panel;$('compare').hidden=!panel;
+ if(!panel){$('compare').innerHTML='';return false}
+ $('watchbox').hidden=true;
+ document.querySelectorAll('nav button').forEach(b=>{b.classList.remove('on');b.setAttribute('aria-pressed','false')});
+ if(panel==='mine'){
+  const p=mine.profile;
+  $('compare').innerHTML='<h1>このPCへの影響</h1><div class="spec">'+[p.gpu,'VRAM '+p.vram_gb+' GB','RAM '+p.ram_gb+' GB',p.os].map(x=>'<span>'+esc(x)+'</span>').join('')+'</div><div class="info">'+esc(today)+'号の個人版です。見出しと要約から、確認するポイントを整理しました。実機での動作や速度を保証するものではありません。</div><div class="pcgrid">'+mine.items.map(e=>{
+   const a=current[e.index];return '<section class="pcitem"><div class="row"><span class="eyebrow">'+esc(e.label)+'</span>'+ref(a)+'</div><button class="title" data-jump="'+e.index+'">'+esc(a.headline)+'</button><div class="small">'+(e.selected?'ローカルAIが選んだ一文':'要約から')+'</div><div>'+esc(e.sentence)+'</div><div class="pcnote">'+esc(e.note)+'</div></section>'
+  }).join('')+'</div>'+(mine.items.length?'':'<div class="empty">該当する記事はありません。</div>');
+ }else if(panel==='stories'){
+  const chosen=threads.find(t=>t.name===focusTopic)||threads[0];
+  const menu=threads.map(t=>'<button data-thread="'+esc(t.name)+'" aria-pressed="'+(chosen===t)+'"><span>'+esc(t.name)+'</span><small>'+dateMark(base[t.entries[0][0]])+'　'+t.entries.length+'件</small></button>').join('');
+  $('compare').innerHTML='<h1>前回からの変化</h1><div class="info">'+esc(cutoff||day)+'号までの掲載内容を比較します。日付は朝刊の発行日です。</div>'+(chosen?'<div class="comparison"><div class="topicList">'+menu+'</div><div class="focus">'+compareThread(chosen)+'</div></div>':'<div class="empty">この号までに比較できるテーマはありません。</div>');
+  const active=$('compare').querySelector('.topicList [aria-pressed=true]');if(active)active.parentElement.scrollLeft=active.offsetLeft-active.parentElement.offsetLeft;
+ }else{
+  $('compare').innerHTML='<h1>価格の推移</h1><div class="info">記事に掲載された価格を比較しています。変化率は各グラフの最初の価格が基準です。</div>'+
+ (prices.length?'<div class="charts">'+prices.map(chart).join('')+'</div>':'<div class="empty">この号までに条件の揃う価格情報はありません。</div>')+
+ (prices.some(p=>p.unit==='USD')?'<div class="caution"><b>米ドル建ての参考値</b><br>各記事の原文から、同じ製品の年初・年央・記事時点の価格を抽出しています。日本の店頭価格や本日の販売価格とは異なります。</div>':'')+
+ '<div class="caution"><b>国内価格の比較条件</b><br>型番・店舗・配信元が一致し、税込価格を原文と要約で確認できたものが対象です。シリーズ名だけが共通の別機種、価格帯や割引額は比較から除きます。</div>';
+ }
+ return true
+}
+
+function article(a,i,type){
+ const big=type==='lead',side=type==='pick',read=seen.has(a.url),visible=big||full||open.has(a.url);
+ const head='<button class="title" data-act="'+(big||!a.summary?'linkout':'toggle')+'" '+(big||!a.summary?'':'aria-expanded="'+visible+'"')+'>'+esc(a.headline)+'</button>';
+ const matched=words.split(/[,、，\n]/).map(t=>t.trim()).filter(t=>norm(t)&&norm([a.headline,a.summary,a.source,a.category].join(' ')).includes(norm(t)))[0];
+ const meta='<div class="meta"><span class="tag">'+esc(a.category)+'</span>'+link(a,a.source)+(side?'':'<span>'+esc((a.date||a.day).slice(5).replace('-','/'))+(read?' · 既読':'')+'</span>')+(matched?'<span style="color:var(--hot)">追跡中　'+esc(matched)+'</span>':'')+'</div>';
+ const sub=(visible&&a.summary?'<p>'+esc(a.summary)+'</p>':'')+(visible?contextAction(a):'');
+ const buttons='<div class="actions">'+link(a,'原文を読む')+'<button data-act="read">'+(read?'未読に戻す':'既読にする')+'</button>'+(big?star(a,i):'')+'</div>';
+ return '<article class="'+type+(read?' read':'')+'" data-id="'+i+'">'+(big?'<div class="art"><canvas id="art" aria-hidden="true"></canvas></div>'+meta+head+sub+buttons:side?'<span class="index">0'+(i+1)+'</span><div><div class="row">'+meta+star(a,i)+'</div>'+head+sub+(visible?buttons:'')+'</div>':meta+'<div>'+head+sub+(visible?buttons:'')+'</div>'+star(a,i))+'</article>'
+}
+function render(){
+ if(showComparison())return;
+ let q=$('q').value.trim().split(/\s+/).map(norm).filter(Boolean),all=$('past').checked,terms=words.split(/[,、，\n]/).map(norm).filter(Boolean);
+ const src=mode==='save'?saved:all?base:base.filter(a=>a.day===day);
+ const rows=src.filter(a=>{const s=norm([a.headline,a.source,a.summary,a.category].join(' '));return q.every(t=>s.includes(t))&&(mode!=='watch'||terms.some(t=>s.includes(t)))&&(!$('unread').checked||!seen.has(a.url))});
+ const nav=document.querySelector('nav'),left=nav.scrollLeft;
+ nav.innerHTML=['',...cats.filter(c=>c===category||src.some(a=>a.category===c))].map(c=>'<button data-cat="'+c+'" class="'+(c===category?'on':'')+'" aria-pressed="'+(c===category)+'">'+(c||'すべて')+'</button>').join('');nav.scrollLeft=left;
+ for(let k of ['watch','save']){$(k).innerHTML=icon(k)+(k==='watch'?'追跡':'保存'+(saved.length?' '+saved.length:''));$(k).classList.toggle('on',mode===k);$(k).setAttribute('aria-pressed',mode===k)}
+ $('watchbox').hidden=mode!=='watch';$('past').parentElement.hidden=mode==='save'||!past.length;
+ pool=rows.filter(a=>!category||category===a.category);
+ if(!mode&&terms.length&&!$('sort').selectedIndex){
+  const follows=a=>terms.some(t=>norm([a.headline,a.source,a.summary,a.category].join(' ')).includes(t));
+  pool.sort((a,b)=>Number(follows(b))-Number(follows(a)));
+ }
+ if($('sort').selectedIndex===1)pool.sort((a,b)=>(b.date||b.day).localeCompare(a.date||a.day));if($('sort').selectedIndex===2)pool.sort((a,b)=>a.source.localeCompare(b.source,'ja'));
+ const front=!mode&&!category&&!q.length&&!all&&!$('unread').checked&&!$('sort').selectedIndex&&pool.length;
+ const d=new Date(day+'T00:00:00Z'),stamp=(d.getUTCMonth()+1)+'月'+d.getUTCDate()+'日（'+'日月火水木金土'[d.getUTCDay()]+'）';
+ $('name').innerHTML=esc(mode==='save'?'保存した記事':mode==='watch'?'キーワード追跡':q.length?'検索結果':category|| (all?'過去号と最新号':stamp+'の朝刊'))+(front?'<span class="num">'+day.slice(0,4)+' / DAILY EDITION</span>':'');
+ $('stats').textContent=(all&&mode!=='save'?new Set(base.map(a=>a.day)).size+'号分　':'')+pool.length+'件　'+new Set(pool.map(a=>a.source)).size+'配信元';
+ let picks=front?pool.filter(x=>x.kind==='記事'||terms.some(t=>norm([x.headline,x.source,x.summary,x.category].join(' ')).includes(t))).slice(0,5):[];
+ if(front&&picks.length===0)picks=pool.slice(0,1);
+ if(picks.length)pool=[...picks,...pool.filter(x=>!picks.includes(x))];
+ $('hero').innerHTML=picks.length?'<div class="'+(picks.length>1?'grid':'')+'">'+article(pool[0],0,'lead')+(picks.length>1?'<section class="side"><h2 class="eyebrow">あわせて読みたい</h2>'+picks.slice(1).map((a,i)=>article(a,i+1,'pick')).join('')+'</section>':'')+'</div>':'';
+ draw();$('label').textContent=picks.length?'そのほかの記事　'+(pool.length-picks.length)+'件':'記事一覧';
+ $('expand').textContent=full?'見出しだけ表示':'要約を表示';
+ $('list').innerHTML=pool.length?pool.slice(picks.length).map((a,i)=>article(a,i+picks.length,'story')).join(''):'<div class="empty">'+(mode==='watch'&&!terms.length?'追跡したい製品名やキーワードを入力してください。':mode==='save'&&!saved.length?'記事のしおりを押すと、ここで読み返せます。':'該当する記事はありません。')+'<br><button class="primary" id="reset">朝刊に戻る</button></div>'
+}
+function reset(){panel='';mode='';category='';$('q').value='';$('past').checked=false;$('unread').checked=false;$('sort').selectedIndex=0;open.clear();render()}
+function mark(a,value){value?seen.add(a.url):seen.delete(a.url);put('seen',[...seen].slice(-5000))}
+document.addEventListener('click',e=>{
+ let b=e.target.closest('button,a');if(!b)return;
+ if(b.hasAttribute('data-panel')){switchPanel(b.dataset.panel);return}
+ if(b.hasAttribute('data-thread')){if(b.dataset.asof)cutoff=b.dataset.asof;focusTopic=b.dataset.thread;switchPanel('stories',true);return}
+ if(b.hasAttribute('data-track')){track(b.dataset.track);return}
+ if(b.hasAttribute('data-jump')){goToItem(+b.dataset.jump);return}
+ if(b.id==='reset'){reset();return}
+ if(b.hasAttribute('data-cat')){panel='';category=b.dataset.cat;render();return}
+ let box=b.closest('article');if(!box)return;
+ let a=pool[+box.dataset.id],act=b.dataset.act;if(!a)return;
+ let y=box.getBoundingClientRect().top;
+ if(act==='save'){saved=isSaved(a)?saved.filter(x=>x.url!==a.url):[a,...saved];put('saved',saved)}
+ if(act==='read')mark(a,!seen.has(a.url));
+ if(act==='link'||act==='linkout'){mark(a,true);if(act==='linkout')window.open(a.url,'_blank','noopener,noreferrer');setTimeout(render,80);return}
+ if(act==='toggle'){if(full){open=new Set(pool.map(x=>x.url));full=false}if(open.has(a.url))open.delete(a.url);else{open.add(a.url);if(!$('unread').checked)mark(a,true)}}
+ render();let idx=pool.indexOf(a),next=document.querySelector('[data-id="'+idx+'"]');if(next){window.scrollBy(0,next.getBoundingClientRect().top-y);next.querySelector('[data-act="'+act+'"]')?.focus({preventScroll:true})}
+});
+$('home').onclick=e=>{e.preventDefault();if(location.pathname.includes('/editions/')){location.href='../index.html';return}day=today;$('day').value=day;reset()};
+$('day').onchange=e=>{day=e.target.value;if(!base.some(a=>a.day===day)){location.href='https://hm2236-dev.github.io/jamio-news-local/editions/'+day+'.html';return}reset()};
+$('watchbox').onsubmit=e=>{e.preventDefault();words=$('keys').value;put('words',words);render()};
+for(let m of ['watch','save'])$(m).onclick=()=>{panel='';mode=mode===m?'':m;category='';$('q').value='';$('past').checked=mode==='watch'&&!!past.length;$('unread').checked=false;render();if(mode==='watch')$('keys').focus()};
+$('expand').onclick=()=>{full=!full;open.clear();render()};
+for(let id of ['q','past','unread','sort'])$(id).oninput=()=>{if(panel){panel='';category='';mode='';$('past').checked=!!past.length}render()};
+document.onkeydown=e=>{if(e.key==='/'&&!e.ctrlKey&&!e.altKey&&!['INPUT','SELECT'].includes(e.target.tagName)){e.preventDefault();$('q').focus()}};
+render();
+</script></body></html>
